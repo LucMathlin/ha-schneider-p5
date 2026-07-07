@@ -59,24 +59,24 @@ MANUFACTURER: Final = "Schneider Electric"
 # ---------------------------------------------------------------------------
 
 RELAY_MODELS: Final[list[str]] = [
-    "P5U20-CT",
-    "P5U20-LPCT/LPVT",
-    "P5V20",
-    "P5F30",
-    "P5M30",
-    "P5T30",
-    "P5L30",
+    "p5u20_ct",
+    "p5u20_lpct_lpvt",
+    "p5v20",
+    "p5f30",
+    "p5m30",
+    "p5t30",
+    "p5l30",
 ]
 
 # Device-registry model display strings (Req 19.4).
 MODEL_DISPLAY: Final[dict[str, str]] = {
-    "P5U20-CT": "PowerLogic P5U20-CT",
-    "P5U20-LPCT/LPVT": "PowerLogic P5U20-LPCT/LPVT",
-    "P5V20": "PowerLogic P5V20",
-    "P5F30": "PowerLogic P5F30",
-    "P5M30": "PowerLogic P5M30",
-    "P5T30": "PowerLogic P5T30",
-    "P5L30": "PowerLogic P5L30",
+    "p5u20_ct": "PowerLogic P5U20-CT",
+    "p5u20_lpct_lpvt": "PowerLogic P5U20-LPCT/LPVT",
+    "p5v20": "PowerLogic P5V20",
+    "p5f30": "PowerLogic P5F30",
+    "p5m30": "PowerLogic P5M30",
+    "p5t30": "PowerLogic P5T30",
+    "p5l30": "PowerLogic P5L30",
 }
 
 # ---------------------------------------------------------------------------

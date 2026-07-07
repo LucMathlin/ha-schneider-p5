@@ -50,8 +50,8 @@ class CapabilityProfile:
 # behaviour), P5x30 models use 40 here. The "32" in the design summary table is
 # treated as a transcription slip, not the intended count.
 MODEL_PROFILES: dict[str, CapabilityProfile] = {
-    "P5U20-CT": CapabilityProfile(
-        model="P5U20-CT",
+    "p5u20_ct": CapabilityProfile(
+        model="p5u20_ct",
         phase_current=True,
         neutral_current=True,
         phase_voltage=False,
@@ -63,8 +63,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=1,
     ),
-    "P5U20-LPCT/LPVT": CapabilityProfile(
-        model="P5U20-LPCT/LPVT",
+    "p5u20_lpct_lpvt": CapabilityProfile(
+        model="p5u20_lpct_lpvt",
         phase_current=True,
         neutral_current=True,
         phase_voltage=True,
@@ -81,8 +81,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=1,
     ),
-    "P5V20": CapabilityProfile(
-        model="P5V20",
+    "p5v20": CapabilityProfile(
+        model="p5v20",
         phase_current=False,
         neutral_current=False,
         phase_voltage=True,
@@ -95,8 +95,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=1,
     ),
-    "P5F30": CapabilityProfile(
-        model="P5F30",
+    "p5f30": CapabilityProfile(
+        model="p5f30",
         phase_current=True,
         neutral_current=True,
         phase_voltage=True,
@@ -108,8 +108,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=2,
     ),
-    "P5M30": CapabilityProfile(
-        model="P5M30",
+    "p5m30": CapabilityProfile(
+        model="p5m30",
         phase_current=True,
         neutral_current=True,
         phase_voltage=True,
@@ -121,8 +121,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=2,
     ),
-    "P5T30": CapabilityProfile(
-        model="P5T30",
+    "p5t30": CapabilityProfile(
+        model="p5t30",
         phase_current=True,
         neutral_current=True,
         # VN input only, no VA/VB/VC → no phase voltage, no frequency,
@@ -136,8 +136,8 @@ MODEL_PROFILES: dict[str, CapabilityProfile] = {
         object_count=4,
         ethernet_port_count=2,
     ),
-    "P5L30": CapabilityProfile(
-        model="P5L30",
+    "p5l30": CapabilityProfile(
+        model="p5l30",
         phase_current=True,
         neutral_current=True,
         phase_voltage=True,

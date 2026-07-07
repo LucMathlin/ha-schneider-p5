@@ -46,38 +46,78 @@
   "selector": {
     "model": {
       "options": {
-        "P5U20-CT": "P5U20-CT",
-        "P5U20-LPCT/LPVT": "P5U20-LPCT/LPVT",
-        "P5V20": "P5V20",
-        "P5F30": "P5F30",
-        "P5M30": "P5M30",
-        "P5T30": "P5T30",
-        "P5L30": "P5L30"
+        "p5u20_ct": "P5U20-CT",
+        "p5u20_lpct_lpvt": "P5U20-LPCT/LPVT",
+        "p5v20": "P5V20",
+        "p5f30": "P5F30",
+        "p5m30": "P5M30",
+        "p5t30": "P5T30",
+        "p5l30": "P5L30"
       }
     }
   },
   "entity": {
     "sensor": {
-      "current_ia": { "name": "Current IA" },
-      "current_ib": { "name": "Current IB" },
-      "current_ic": { "name": "Current IC" },
-      "current_in_meas": { "name": "Earth current IN.meas" },
-      "current_in_sens": { "name": "Sensitive earth current IN.sens" },
-      "voltage_va": { "name": "Voltage VA" },
-      "voltage_vb": { "name": "Voltage VB" },
-      "voltage_vc": { "name": "Voltage VC" },
-      "voltage_vab": { "name": "Voltage VAB" },
-      "voltage_vbc": { "name": "Voltage VBC" },
-      "voltage_vca": { "name": "Voltage VCA" },
-      "voltage_vn": { "name": "Residual voltage VN" },
-      "frequency": { "name": "Frequency" },
-      "power_active": { "name": "Active power" },
-      "power_reactive": { "name": "Reactive power" },
-      "power_apparent": { "name": "Apparent power" },
-      "power_factor": { "name": "Power factor" },
-      "cosphi": { "name": "Cos φ" },
-      "energy_import": { "name": "Active energy import" },
-      "energy_export": { "name": "Active energy export" },
+      "current_ia": {
+        "name": "Current IA"
+      },
+      "current_ib": {
+        "name": "Current IB"
+      },
+      "current_ic": {
+        "name": "Current IC"
+      },
+      "current_in_meas": {
+        "name": "Earth current IN.meas"
+      },
+      "current_in_sens": {
+        "name": "Sensitive earth current IN.sens"
+      },
+      "voltage_va": {
+        "name": "Voltage VA"
+      },
+      "voltage_vb": {
+        "name": "Voltage VB"
+      },
+      "voltage_vc": {
+        "name": "Voltage VC"
+      },
+      "voltage_vab": {
+        "name": "Voltage VAB"
+      },
+      "voltage_vbc": {
+        "name": "Voltage VBC"
+      },
+      "voltage_vca": {
+        "name": "Voltage VCA"
+      },
+      "voltage_vn": {
+        "name": "Residual voltage VN"
+      },
+      "frequency": {
+        "name": "Frequency"
+      },
+      "power_active": {
+        "name": "Active power"
+      },
+      "power_reactive": {
+        "name": "Reactive power"
+      },
+      "power_apparent": {
+        "name": "Apparent power"
+      },
+      "power_factor": {
+        "name": "Power factor"
+      },
+      "cosphi": {
+        "name": "Cos φ"
+      },
+      "energy_import": {
+        "name": "Active energy import"
+      },
+      "energy_export": {
+        "name": "Active energy export"
+      },
       "mode_of_use": {
         "name": "Mode of use",
         "state": {
@@ -86,21 +126,43 @@
           "test_block": "Test block"
         }
       },
-      "fault_last_value": { "name": "Last fault value" },
-      "fault_i1_value": { "name": "I>1 fault value" },
-      "fault_in1_current": { "name": "Last fault IN>1 current" }
+      "fault_last_value": {
+        "name": "Last fault value"
+      },
+      "fault_i1_value": {
+        "name": "I>1 fault value"
+      },
+      "fault_in1_current": {
+        "name": "Last fault IN>1 current"
+      }
     },
     "binary_sensor": {
-      "digital_input": { "name": "Digital input {number}" },
-      "object_cb": { "name": "Object 1 (CB)" },
-      "object_state": { "name": "Object {number}" },
-      "alive": { "name": "Relay alive" },
-      "ethernet_link": { "name": "Ethernet port {number} link" },
-      "remote_local": { "name": "Remote/Local" }
+      "digital_input": {
+        "name": "Digital input {number}"
+      },
+      "object_cb": {
+        "name": "Object 1 (CB)"
+      },
+      "object_state": {
+        "name": "Object {number}"
+      },
+      "alive": {
+        "name": "Relay alive"
+      },
+      "ethernet_link": {
+        "name": "Ethernet port {number} link"
+      },
+      "remote_local": {
+        "name": "Remote/Local"
+      }
     },
     "button": {
-      "cb_open": { "name": "Open CB" },
-      "cb_close": { "name": "Close CB" }
+      "cb_open": {
+        "name": "Open CB"
+      },
+      "cb_close": {
+        "name": "Close CB"
+      }
     }
   }
 }
