@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect PowerLogic P5 relay",
+        "description": "Enter the connection details and select your relay model. The model determines which sensors are created.",
+        "data": {
+          "name": "Name",
+          "model": "Relay model",
+          "host": "Host",
+          "port": "Modbus TCP port",
+          "unit_id": "Unit ID (Modbus slave address)",
+          "cb_control": "Enable circuit breaker control"
+        },
+        "data_description": {
+          "host": "Hostname or IP address of the relay or Modbus gateway.",
+          "port": "Default is 502.",
+          "unit_id": "Modbus slave address, 1–247. Default is 1.",
+          "cb_control": "When enabled, Open CB and Close CB buttons are created. The relay's 'Via SCADA' setting must also be enabled for commands to work."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect. Check the host, port, and network.",
+      "cannot_communicate": "Connected, but the relay did not respond to a register read. Enable 'Legacy points' on the relay and check the Unit ID.",
+      "invalid_unit_id": "Unit ID must be between 1 and 247.",
+      "unknown": "An unexpected error occurred. Check the logs for details."
+    },
+    "abort": {
+      "already_configured": "This relay (host, port, and Unit ID) is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rename relay",
+        "data": {
+          "name": "Name"
+        },
+        "data_description": {
+          "name": "Display name for this relay and its device."
+        }
+      }
+    }
+  },
+  "selector": {
+    "model": {
+      "options": {
+        "P5U20-CT": "P5U20-CT",
+        "P5U20-LPCT/LPVT": "P5U20-LPCT/LPVT",
+        "P5V20": "P5V20",
+        "P5F30": "P5F30",
+        "P5M30": "P5M30",
+        "P5T30": "P5T30",
+        "P5L30": "P5L30"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "current_ia": { "name": "Current IA" },
+      "current_ib": { "name": "Current IB" },
+      "current_ic": { "name": "Current IC" },
+      "current_in_meas": { "name": "Earth current IN.meas" },
+      "current_in_sens": { "name": "Sensitive earth current IN.sens" },
+      "voltage_va": { "name": "Voltage VA" },
+      "voltage_vb": { "name": "Voltage VB" },
+      "voltage_vc": { "name": "Voltage VC" },
+      "voltage_vab": { "name": "Voltage VAB" },
+      "voltage_vbc": { "name": "Voltage VBC" },
+      "voltage_vca": { "name": "Voltage VCA" },
+      "voltage_vn": { "name": "Residual voltage VN" },
+      "frequency": { "name": "Frequency" },
+      "power_active": { "name": "Active power" },
+      "power_reactive": { "name": "Reactive power" },
+      "power_apparent": { "name": "Apparent power" },
+      "power_factor": { "name": "Power factor" },
+      "cosphi": { "name": "Cos φ" },
+      "energy_import": { "name": "Active energy import" },
+      "energy_export": { "name": "Active energy export" },
+      "mode_of_use": {
+        "name": "Mode of use",
+        "state": {
+          "normal": "Normal",
+          "test": "Test",
+          "test_block": "Test block"
+        }
+      },
+      "fault_last_value": { "name": "Last fault value" },
+      "fault_i1_value": { "name": "I>1 fault value" },
+      "fault_in1_current": { "name": "Last fault IN>1 current" }
+    },
+    "binary_sensor": {
+      "digital_input": { "name": "Digital input {number}" },
+      "object_cb": { "name": "Object 1 (CB)" },
+      "object_state": { "name": "Object {number}" },
+      "alive": { "name": "Relay alive" },
+      "ethernet_link": { "name": "Ethernet port {number} link" },
+      "remote_local": { "name": "Remote/Local" }
+    },
+    "button": {
+      "cb_open": { "name": "Open CB" },
+      "cb_close": { "name": "Close CB" }
+    }
+  }
+}

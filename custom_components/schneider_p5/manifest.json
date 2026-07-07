@@ -1,0 +1,12 @@
+{
+  "domain": "schneider_p5",
+  "name": "Schneider Electric PowerLogic P5",
+  "codeowners": ["@LucMathlin"],
+  "config_flow": true,
+  "documentation": "https://github.com/LucMathlin/ha-schneider-p5",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/LucMathlin/ha-schneider-p5/issues",
+  "requirements": ["pymodbus>=3.6,<4.0"],
+  "version": "0.1.0"
+}
